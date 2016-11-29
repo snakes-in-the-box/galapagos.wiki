@@ -13,7 +13,9 @@ Any evolutionary algorithm evolves a set of individuals, in the case of Genetic 
 Scala has simple and flexible means for creating this type of data structure:
 
 `abstract class Tree
+
   case class Node(left: Tree, right: Tree, op: (Double, Double) => Double) extends Tree
+
   case class Leaf(x: Double, feature: String) extends Tree
 `
 
