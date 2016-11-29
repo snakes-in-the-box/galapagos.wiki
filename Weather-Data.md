@@ -1,20 +1,22 @@
-###15_minute_obs/
+###Weather Data
+The following key is taken from the fawn data site:
+####15_minute_obs/
   There are two files in this folder for each year of observations.
   * YYYY-1.csv.zip : contains stations 110 (Jay) through 310 (Brooksville)
   * YYYY-2.csv.zip : contains stations 320 (Apopka) through 490 (Arcadia)
   Look up the FAWN station ID here: http://fawn.ifas.ufl.edu/tour/location_info.php
   
-###daily_summaries/
+####daily_summaries/
   Each file in this folder has daily summaries of data from each station,
   generally including avg, min, and max for readings and totals for cumulative
   measurements.
 
-###FORMAT
+####FORMAT
 
 Each zip file contains one data file in CSV (comma separated values) format 
 and should open with most data oriented applications, like Excel.
 
-###DATA COLUMN NOTES
+####DATA COLUMN NOTES
 
 **StationID** - The FAWN Station ID. You can look these up:
   http://fawn.ifas.ufl.edu/tour/location_info.php
