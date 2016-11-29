@@ -8,4 +8,6 @@ Galapagos is a distributed Genetic Programming algorithm. Genetic Programming is
 
 [Genetic Programming](https://github.com/snakes-in-the-box/galapagos/wiki/Genetic-Programming)
 
+[Weather Data](https://github.com/snakes-in-the-box/galapagos/wiki/Weather-Data)
+
 
