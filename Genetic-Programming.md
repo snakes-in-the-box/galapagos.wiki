@@ -15,4 +15,4 @@ The second is a "death-selection" which compares the fitness of at least two ran
 
 New individuals are made through crossover, the process of blending traits from two individuals, or mutation, the process of altering traits at random. Interestingly, the first Genetic Programming algorithms did not use mutation at all, viewing it as unnecessary. Later research showed that a small mutation rate can be beneficial which is the approach we took for this project. In our case crossover look at two random subt-rees from two individuals and swaps them. Here is a visual explanation:
 
-![crossover](http://images.slideplayer.com/3/778832/slides/slide_51.jpg)
+![crossover](http://archive.turbulence.org/Works/thacker/Genetic_Prog/cross2.gif)
