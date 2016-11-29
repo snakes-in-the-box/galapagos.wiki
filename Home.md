@@ -27,3 +27,15 @@ This works in a very similar way to overloading a class in Java with multiple co
 `case Leaf(x, f) => x.toString + ":" + f.toString }`
 
 This syntax makes writing recursive functions easier with very concise looking results.
+
+### Genetic Programming
+
+Every evolutionary algorithm requires a few key features in order to operate. These are:
+
+1. A way to evaluate the fitness of an individual
+
+2. Selective pressure on the population of individuals based on said fitness
+
+3. An intelligent way to make new individuals
+
+
