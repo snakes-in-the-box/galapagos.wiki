@@ -24,4 +24,6 @@ This works in a very similar way to overloading a class in Java with multiple co
 
 `case Node(l, r, op) => printFunction(l) + opToString(op) + printFunction(r)`
 
- `case Leaf(x, f) => x.toString + ":" + f.toString }`
+`case Leaf(x, f) => x.toString + ":" + f.toString }`
+
+This syntax makes writing recursive functions easier with very concise looking results.
