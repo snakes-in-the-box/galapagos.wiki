@@ -1,5 +1,5 @@
 ###Weather Data
-The following key is taken from the fawn data site:
+The following key is taken from the [fawn data site](ftp://agrofawn-prod01.osg.ufl.edu/fawnpub/data/README.txt):
 ####15_minute_obs/
   There are two files in this folder for each year of observations.
   * YYYY-1.csv.zip : contains stations 110 (Jay) through 310 (Brooksville)
