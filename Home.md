@@ -11,8 +11,5 @@ Galapagos is a distributed Genetic Programming algorithm. Genetic Programming is
 [Weather Data](https://github.com/snakes-in-the-box/galapagos/wiki/Weather-Data)
 
 
-def paperFunct(temp: Double, humidity: Double): Double = {
-        temp * atan(0.151977 * pow(humidity + 8.313659, 1/2)) + atan(temp + humidity) - atan(humidity - 1.676331) + 0.00391838 * pow(humidity, 3/2) * atan(0.023101 * humidity) - 4.686035
-      }
 
 
