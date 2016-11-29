@@ -8,4 +8,4 @@ Galapagos is a distributed Genetic Programming algorithm. Genetic Programming is
 
 Any evolutionary algorithm evolves a set of individuals, in the case of Genetic Programming we evolve a set of formulas. One of the most common approaches is to represent a formula as a tree, with the leafs representing mathematical constants or variables from external data, and nodes to represent binary operations between these leafs. Here is a visual example:
 
-
+![geneTree](https://upload.wikimedia.org/wikipedia/commons/7/77/Genetic_Program_Tree.png)
